@@ -8,7 +8,7 @@ A multi-agent AI platform that automates the software development life cycle. De
 plain English, and five role-based agents plan, build, review and test a working CRUD REST API,
 executed live in a network-isolated Docker sandbox and streamed to a dashboard you can follow.
 
-[![Quality checks](https://github.com/MihirPatel2105/CodeForge/actions/workflows/quality.yml/badge.svg)](https://github.com/MihirPatel2105/CodeForge/actions/workflows/quality.yml)
+[![Quality checks](https://github.com/tanmay866/CodeForge/actions/workflows/quality.yml/badge.svg)](https://github.com/tanmay866/CodeForge/actions/workflows/quality.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Python 3.11](https://img.shields.io/badge/python-3.11-3776AB?logo=python&logoColor=white)
 ![Next.js 15](https://img.shields.io/badge/Next.js-15-000000?logo=nextdotjs&logoColor=white)
@@ -120,7 +120,7 @@ checkpoints and per-iteration artifacts, which power stream replay and the Diff 
 ### Quick start
 
 ```bash
-git clone https://github.com/MihirPatel2105/CodeForge.git
+git clone https://github.com/tanmay866/CodeForge.git
 cd CodeForge
 ```
 
@@ -389,6 +389,11 @@ CodeForge/
 1. Fork the repository and create a branch off `main`.
 2. Make your changes, and run the checks in [Testing](#testing).
 3. Open a pull request describing what changed and why.
+
+## Original repository
+
+CodeForge was built as a team capstone project. This repository is a copy of the original at
+[MihirPatel2105/CodeForge](https://github.com/MihirPatel2105/CodeForge).
 
 ## License
 
